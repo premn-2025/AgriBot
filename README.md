@@ -1,4 +1,4 @@
-# Agri bot: AI-Powered Agriculture Chatbot
+# AgriBot: AI-Powered Agriculture Chatbot
 
 ## Project Overview
 Agri bot: AI-Powered Agriculture Chatbot is a Python web application designed to empower farmers with information accessibility. Agri bot leverages a Retrieval-Augmented Generation model to address farmer's agricultural queries. The RAG model retrieves the most relevant information from a comprehensive repository of agricultural websites and PDF documents and utilizes that information to generate informative and comprehensive responses tailored to each user's specific question with precise answers.
@@ -27,8 +27,8 @@ To do so:-
 ----
 `STEP 2` - Cloning the Repository :
 ```
-  git clone https://github.com/jayeshbhandarkar/AgriGenius.git
-  cd AgriGenius
+  git clone https://github.com/premn-2025/AgriBot.git
+  cd AgriBot
 ```
 ----
 `STEP 3` - Installing all the Dependancies :
@@ -48,10 +48,6 @@ To do so:-
 `STEP 6` - Ask questions related to agriculture in the provided input field.
 
 ---
-
-## Screenshot
-- ### Agri bot ChatBot Interface
-![Main Interface](static/interface.png)
 
 ## Additional Notes
 
