@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id='favicon' rel="shortcut icon" href="../static/logo.png" type="image/x-png">
+    <title>Agri bot</title>
+    
+    <!-- Modern Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Updated Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Your CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Background animated elements -->
+    <div class="bg-animation"></div>
+    
+    <div class="chat-container">
+        <!-- Modern Header with Gradient -->
+        <div class="chat-header">
+            <div class="header-shimmer"></div>
+            <div class="logo-title">
+                <div class="logo-circle">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <div class="header-text">
+                    <h1>Agri bot</h1>
+                    <p class="header-subtitle">AI-Powered Agriculture Assistant</p>
+                </div>
+            </div>
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span>Online</span>
+            </div>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatPanel">
+            <!-- Messages will be dynamically added here -->
+        </div>
+
+        <!-- Modern Input Area -->
+        <div class="chat-input">
+            <form id="chatbot-form">
+                <div class="input-wrapper">
+                    <input type="text" id="messageText" name="messageText" placeholder="Ask me anything about agriculture...">
+                    <div class="input-border"></div>
+                </div>
+                
+                <div class="button-group">
+                    <button id="chatbot-form-btn-voice" type="button" title="Voice Input">
+                        <i class="fas fa-microphone"></i>
+                        <div class="button-ripple"></div>
+                    </button>
+                    <button id="chatbot-form-btn" type="submit" title="Send Message">
+                        <i class="fas fa-paper-plane"></i>
+                        <div class="button-ripple"></div>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Modern Footer -->
+        <div class="chat-footer">
+            <button id="chatbot-form-btn-clear" class="clear-btn">
+                <i class="fas fa-trash-alt"></i>
+                Clear Chat
+            </button>
+            
+            <div class="footer-controls">
+                <div class="voice-reading">
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="voiceReadingCheckbox">
+                        <label for="voiceReadingCheckbox">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <span>Voice Reading</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
+</body>
+</html>
